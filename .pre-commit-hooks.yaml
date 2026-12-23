@@ -1,0 +1,6 @@
+- id: envgaps
+  name: envgaps
+  description: Check that env vars read in code are listed in the env template.
+  entry: envgaps scan
+  language: python
+  pass_filenames: false
