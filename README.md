@@ -15,7 +15,7 @@ terminal, in JSON or as GitHub Actions annotations.
 
 ## Install
 
-No dependencies; Python 3.9 or newer.
+No dependencies; Python 3.10 or newer.
 
 ```sh
 pipx install git+https://github.com/llnzfr/envgaps

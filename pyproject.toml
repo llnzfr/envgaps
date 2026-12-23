@@ -7,7 +7,7 @@ name = "envgaps"
 version = "0.1.0"
 description = "Find env vars your code reads that .env.example lacks, and template entries nothing reads."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "llnzfr", email = "263035196+llnzfr@users.noreply.github.com" }]
 keywords = ["dotenv", "environment-variables", "env", "cli", "linter"]

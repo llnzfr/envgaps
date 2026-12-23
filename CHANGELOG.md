@@ -15,4 +15,6 @@ First release.
   `KEY=` lines; `--dry-run` prints them without writing.
 - Exit codes: 0 clean or below the threshold, 1 findings at or above it,
   2 bad arguments or layout.
-- Zero dependencies, Python 3.9+.
+- CI runs the 33 tests, a `pip install` smoke check and an example scan on
+  Python 3.10 to 3.14.
+- Zero dependencies, Python 3.10+.
